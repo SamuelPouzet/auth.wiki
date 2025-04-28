@@ -7,3 +7,5 @@ The objective of this module is to propose an authentication system for the Lami
 [Access configuration](https://github.com/SamuelPouzet/auth/wiki/Access-configuration)
 
 [Controllers plugins](https://github.com/SamuelPouzet/auth/wiki/Controller-plugins)
+
+[User Entity resolver](https://github.com/SamuelPouzet/auth/wiki/User-Entity)
