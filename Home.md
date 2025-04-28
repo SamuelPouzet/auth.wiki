@@ -5,3 +5,5 @@ The objective of this module is to propose an authentication system for the Lami
 [Form management](https://github.com/SamuelPouzet/auth/wiki/Forms)
 
 [Access configuration](https://github.com/SamuelPouzet/auth/wiki/Access-configuration)
+
+[Controllers plugins](https://github.com/SamuelPouzet/auth/wiki/Controller-plugins)
