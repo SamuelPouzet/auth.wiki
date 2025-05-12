@@ -1,5 +1,9 @@
 The login needs a form, which implements SamuelPouzet\Auth\Interface\Form\AuthFormInterface
+
+
 An example:
+
+use SamuelPouzet\Auth\Service\CredentialService
 
     public function loginAction(): ViewModel
     {
