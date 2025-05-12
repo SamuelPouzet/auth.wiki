@@ -1,4 +1,5 @@
 Simple
+use SamuelPouzet\Auth\Service\CredentialService
 
     public function logoutAction(): Response
     {
