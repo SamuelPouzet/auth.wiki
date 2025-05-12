@@ -1,1 +1,4 @@
 [User creation](https://github.com/SamuelPouzet/auth/wiki/User-creation)
+
+[Login](https://github.com/SamuelPouzet/auth/wiki/Login-Controller)
+
