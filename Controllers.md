@@ -7,3 +7,5 @@
 [Update user](https://github.com/SamuelPouzet/auth/wiki/Update-user)
 
 [Validate with mail link](https://github.com/SamuelPouzet/auth/wiki/Activation)
+
+[Ask for a forgotten password](https://github.com/SamuelPouzet/auth/wiki/Ask-for-a-forgotten-password)
