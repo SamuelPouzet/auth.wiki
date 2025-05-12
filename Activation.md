@@ -1,5 +1,7 @@
 we'll use an url gotten by mail with a token passed as route parameter (id in this example)
 
+we'll need a form implementing SamuelPouzet\Auth\Interface\Form\TokenFormInterface
+
 use SamuelPouzet\Auth\Service\UserService;
     
 public function activateAction(): ViewModel
