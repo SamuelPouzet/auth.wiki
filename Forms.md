@@ -3,14 +3,25 @@ Forms
 We've got some forms, resolved in a formService
 
 login :
-            AuthFormInterface::class => AuthForm::class,
+
+            SamuelPouzet\Auth\Interface\Form\AuthFormInterface;
+
 user :
-            UserFormInterface::class => UserForm::class,
+
+            SamuelPouzet\Auth\Interface\Form\UserFormInterface;
+
 Token :
-            TokenFormInterface::class => TokenForm::class,
+
+            SamuelPouzet\Auth\Interface\Form\TokenFormInterface
+
 Update User: 
-            UpdateUserFormInterface::class => UpdateUserForm::class,
+
+            SamuelPouzet\Auth\Interface\Form\UpdateUserFormInterface
+
 Password reinitialisation (asks for a mail)
-            ReinitPasswordFormInterface::class => reinitPasswordForm::class,
+
+            SamuelPouzet\Auth\Interface\Form\ReinitPasswordFormInterface
+
 Password change (changes password)
-            ReloadPasswordFormInterface::class => ReloadPasswordForm::class,
+
+            SamuelPouzet\Auth\Interface\Form\ReloadPasswordFormInterface;
