@@ -2,3 +2,4 @@
 
 [Login](https://github.com/SamuelPouzet/auth/wiki/Login-Controller)
 
+[Logout](https://github.com/SamuelPouzet/auth/wiki/Logout)
