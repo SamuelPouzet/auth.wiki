@@ -1,25 +1,16 @@
 Forms
 
-We've got some forms 
-- The login form
-- The create user form
-- The update user form
+We've got some forms, resolved in a formService
 
-We can override 
-Configuration : 
-    'samuelpouzet' => [
-        'form' => [
-            'authForm' => AuthForm::class,
-            'userForm' => UserForm::class,
-            'updateUserForm' => UpdateUserForm::class,
-        ],
-    ],
-
-Login form:
-authform must implement SamuelPouzet\Auth\Interface\Form\AuthFormInterface
-
-Create user form:
-userForm must implement SamuelPouzet\Auth\Interface\Form\UserFormInterface
-
-Update user form
-updateUserForm must implement SamuelPouzet\Auth\Interface\Form\UpdateUserFormInterface
+login :
+            AuthFormInterface::class => AuthForm::class,
+user :
+            UserFormInterface::class => UserForm::class,
+Token :
+            TokenFormInterface::class => TokenForm::class,
+Update User: 
+            UpdateUserFormInterface::class => UpdateUserForm::class,
+Password reinitialisation (asks for a mail)
+            ReinitPasswordFormInterface::class => reinitPasswordForm::class,
+Password change (changes password)
+            ReloadPasswordFormInterface::class => ReloadPasswordForm::class,
