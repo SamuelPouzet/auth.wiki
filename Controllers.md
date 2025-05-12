@@ -5,3 +5,5 @@
 [Logout](https://github.com/SamuelPouzet/auth/wiki/Logout)
 
 [Update user](https://github.com/SamuelPouzet/auth/wiki/Update-user)
+
+[Validate with mail link](https://github.com/SamuelPouzet/auth/wiki/Activation)
